@@ -404,3 +404,6 @@ No fares and no airline allowance figures shown; viewers told to check their air
 - On screen: 'Source: NHS.uk · checked 13 Dec 2026', 'General info, details may change · Not medical advice'.
 - Photos: Wikimedia Commons, Sunset view from an airplane window above the clouds; Heathrow-T1 by Romazur (Public domain). Checklist and source panels are original graphics.
 - Voice: AI voiceover en-NG-EzinneNeural (edge-tts, calm house style), used as the HeyGen fallback because the HeyGen account showed plan 'free' with no premium credits on 13 Dec 2026. Reusable JUSTJAPA NOW intro and closing bumpers (Jude's HeyGen avatar, made 13 Nov 2026; no new credits). AI-generated. General info, not medical or immigration advice.
+
+## 80-power-banks-lost-bags (photo carousel, 7 slides)
+Original graphics, no photos. Facts read 14 Dec 2026 (~22:05 GMT) from the UK Civil Aviation Authority: caa.co.uk/air-passengers/about-your-trip/baggage/pack-right-safe-flight/, .../safety-advice-on-what-to-pack/, .../lost-delayed-or-damaged-baggage/. The 74Wh figure is a worked example using the CAA formula. General info, not a full list of rules.
