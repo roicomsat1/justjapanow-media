@@ -414,3 +414,12 @@ Original graphics, no photos. Facts read 14 Dec 2026 (~22:05 GMT) from the UK Ci
 - On screen: 'Source: GOV.UK · checked 15 Dec 2026', 'General info, rules may change · Not medical advice'.
 - Photos: Wikimedia Commons, Sunset view from an airplane window above the clouds; Heathrow-T1 by Romazur (Public domain); Baggage carousel A Sandakan Airport (see attributions.json). Checklist and source panels are original graphics.
 - Voice: AI voiceover en-NG-EzinneNeural (edge-tts, calm house style), used as the HeyGen fallback because the HeyGen account showed plan 'free' with no premium credits on 15 Dec 2026. Reusable JUSTJAPA NOW intro and closing bumpers (Jude's HeyGen avatar, made 13 Nov 2026; no new credits). AI-generated. General info, not medical, legal or immigration advice.
+
+## 82-feb-move-fares (carousel, Mon 21 Dec 2026)
+Fares: Google Flights live capture 16 Dec 2026 11:01 UK, Lagos LOS to London LHR one-way, 1 adult, economy (screenshots in pipeline/assets/gflights-los-lhr-feb-20261216/). Screenshot used as evidence. Original graphics otherwise.
+
+## 83-skilled-worker-settlement-27jan-v2 (video, Tue 22 Dec 2026)
+Sources: GOV.UK Statement of changes HC 791 (10 Dec 2026, updated 15 Dec 2026) and its Explanatory Memorandum, read 16 Dec 2026. Photos from Wikimedia Commons as listed in pipeline/attributions.json (Big Ben, Bishopsgate in the Rain - Garry Knight CC BY 2.0, Legal Contract Signature). AI voiceover en-NG-EzinneNeural. JUSTJAPA NOW intro/closing bumpers (HeyGen, made 13 Nov 2026).
+
+## 84-flight-delay-rights (carousel, Wed 23 Dec 2026)
+Source: UK Civil Aviation Authority delays and cancellations pages, read 16 Dec 2026. Original graphics, no photos.
