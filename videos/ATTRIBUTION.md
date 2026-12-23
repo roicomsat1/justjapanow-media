@@ -423,3 +423,28 @@ Sources: GOV.UK Statement of changes HC 791 (10 Dec 2026, updated 15 Dec 2026) a
 
 ## 84-flight-delay-rights (carousel, Wed 23 Dec 2026)
 Source: UK Civil Aviation Authority delays and cancellations pages, read 16 Dec 2026. Original graphics, no photos.
+
+## 86-uk-food-customs-rules-v2 (Sat 26 Dec 2026)
+- Official source: GOV.UK — Bringing food into Great Britain (https://www.gov.uk/bringing-food-into-great-britain), checked 21 Dec 2026 via GOV.UK Content API.
+- Images: Wikimedia Commons photos already logged in `pipeline/attributions.json` (Baggage_carousel_A_Sandakan_Airport.jpg, Heathrow-T1.JPG, Sunset_view_from_an_airplane_window_above_the_clouds.jpg).
+- Voiceover: edge-tts `en-NG-EzinneNeural` + reusable JUSTJAPA NOW intro/closing bumpers.
+
+## 87-uk-graduate-visa-1jan-v2 (edge-tts video + JUSTJAPA NOW bumpers, produced 23 Dec 2026; planned Mon 28 Dec 2026)
+- ORIGINAL JUSTJAPA NOW script (official UK rules: Graduate visa drops from 2 years to 18 months for applications on or after 1 January 2027). No fares.
+- Source read 23 Dec 2026 via GOV.UK Content API (copy in pipeline/research/87/govuk-graduate-visa.json): https://www.gov.uk/graduate-visa — 2 years if you apply on or before 31 December 2026; 18 months on or after 1 January 2027; PhD/doctoral qualification 3 years; must be in the UK on a Student visa or Tier 4 and the university/college must have told the Home Office you completed your course; £937 application fee + healthcare surcharge: £1,552.50 (18 months), £2,070 (2 years), £3,105 (3 years); cannot extend, may switch e.g. to Skilled Worker.
+- On screen: 'GOV.UK · checked 23 Dec 2026', 'General info, not immigration advice · Check GOV.UK'.
+- Photos: Wikimedia Commons, logged in pipeline/attributions.json: Big_Ben_in_2025.08.jpg (CAPTAIN RAJU, CC0); Heathrow-T1.JPG (Romazur, Public domain). Source and checklist panels are original graphics.
+- Voice: AI voiceover en-NG-EzinneNeural (edge-tts). Reusable JUSTJAPA NOW intro and closing bumpers. HeyGen not used (free plan, premium credits null).
+
+## 88-canada-2027-student-cap-v2 (edge-tts video + JUSTJAPA NOW bumpers, produced 23 Dec 2026; planned Tue 29 Dec 2026)
+- ORIGINAL JUSTJAPA NOW script (official Canadian rules: Canada's 2027 international student cap). No fares.
+- Source read 23 Dec 2026 (copy in pipeline/research/88/canada-2027-student-cap.txt): IRCC notice '2027 provincial and territorial allocations under the international student cap', 1 Dec 2026, https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html — up to 403,000 study permits in 2027 (150,000 new arrivals, 253,000 extensions), down from 408,000 in 2026; max 309,670 applications from PAL/TAL-required students accepted for processing; PAL/TAL exemptions: master's and doctoral students at public DLIs, K-12, certain priority/vulnerable groups, extensions at the same DLI and level.
+- On screen: 'Canada.ca · checked 23 Dec 2026', 'General info, not immigration advice · Check canada.ca'.
+- Photos: Wikimedia Commons, logged in pipeline/attributions.json: In_flight_above_scattered_clouds_Unsplash_.jpg (Harry Knight, CC0); Desks_in_an_open_office_space_Unsplash_.jpg (Crew, CC0). Source and checklist panels are original graphics.
+- Voice: AI voiceover en-NG-EzinneNeural (edge-tts). Reusable JUSTJAPA NOW intro and closing bumpers. HeyGen not used.
+
+## 89-lagos-london-mar-2027-fares-v2 (edge-tts video + JUSTJAPA NOW bumpers, produced 23 Dec 2026; planned Wed 30 Dec 2026)
+- Cheap Flight Hacks: real Google Flights capture 23 Dec 2026 11:30-11:31 UK, Lagos LOS to London Heathrow LHR, one-way, 1 adult, economy, Cheapest tab (screenshots + page text in pipeline/assets/gflights-los-lhr-mar-20261223/, captured with pipeline/work/wk-20261223/cap_dates.py). Cheapest: Wed 3 Mar 2027 NGN 466,024; Wed 10 Mar NGN 466,042; Wed 17 Mar NGN 466,649; Wed 24 Mar NGN 466,738 (all RwandAir, 1 stop, 16 hrs 35 min). Wed 3 Mar: Royal Air Maroc 1 stop NGN 490,373; Virgin Atlantic non-stop NGN 735,471; British Airways non-stop NGN 1,156,260. Screenshots used as evidence. Fares change anytime; not a booking offer.
+- On screen: 'Google Flights · checked 23 Dec 2026', 'Fares change anytime · Check airline before booking'.
+- Photos: Wikimedia Commons, logged in pipeline/attributions.json: Lagos_skyline_with_marina.jpg (kopee15, Public domain); MMIA_T2_and_garage.png (MSG17, CC0). Panels are original graphics.
+- Voice: AI voiceover en-NG-EzinneNeural (edge-tts). Reusable JUSTJAPA NOW intro and closing bumpers. HeyGen not used.
